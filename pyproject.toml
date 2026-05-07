@@ -1,0 +1,54 @@
+[build-system]
+requires      = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name        = "polyglean"
+version     = "0.1.0"
+description = "A universal text cleaning and dataset preparation library for any language or script."
+readme      = "README.md"
+license     = "MIT"
+requires-python = ">=3.10"
+
+authors = [
+    { name = "Rasheedat Sikiru", email = "rasheedatsikiru@gmail.com" },
+]
+
+keywords = [
+    "nlp", "text-cleaning", "tts", "corpus", "multilingual",
+    "low-resource", "african-languages", "dataset", "voice-data",
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+    "Natural Language :: English",
+]
+
+dependencies = [
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+    "pyarrow>=14.0",
+]
+
+[project.optional-dependencies]
+dev = ["build", "twine"]
+
+[project.scripts]
+polyglean-clean = "polyglean.cli:clean_main"
+polyglean-split = "polyglean.cli:split_main"
+
+[project.urls]
+"Source Code" = "https://github.com/rasheedatsikiru/polyglean"
+"Bug Tracker" = "https://github.com/rasheedatsikiru/polyglean/issues"
+
+[tool.setuptools.packages.find]
+where   = ["."]
+include = ["polyglean*"]

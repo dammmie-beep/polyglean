@@ -1,0 +1,3 @@
+[console_scripts]
+polyglean-clean = polyglean.cli:clean_main
+polyglean-split = polyglean.cli:split_main
