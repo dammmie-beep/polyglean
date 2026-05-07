@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name        = "polyglean"
-version     = "0.1.0"
+version     = "0.1.1"
 description = "A universal text cleaning and dataset preparation library for any language or script."
 readme      = "README.md"
 license     = "MIT"
@@ -46,8 +46,8 @@ polyglean-clean = "polyglean.cli:clean_main"
 polyglean-split = "polyglean.cli:split_main"
 
 [project.urls]
-"Source Code" = "https://github.com/rasheedatsikiru/polyglean"
-"Bug Tracker" = "https://github.com/rasheedatsikiru/polyglean/issues"
+"Source Code" = "https://github.com/dammmie-beep/polyglean"
+"Bug Tracker" = "https://github.com/dammmie-beep/polyglean/issues"
 
 [tool.setuptools.packages.find]
 where   = ["."]
